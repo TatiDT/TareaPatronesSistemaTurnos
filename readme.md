@@ -122,7 +122,7 @@ Las relaciones `<<include>>` y `<<extend>>` fueron aplicadas siguiendo el están
 
 ## Diagrama de Implementación UML
 
-![Diagrama de Implementación](imagenes/diagrama-implementacion.png)
+![Diagrama de Implementación](imagenes/diagrama-implementacionn.png)
 
 ### Nodos y Componentes Desplegados
 
